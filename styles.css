@@ -34,11 +34,21 @@ header {
     margin-bottom: 52px;
 }
 
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    padding: 36px;
+    color: #F9FAF8;
+}
+
 img {
     width: 500px;
     height: 250px;
     flex-shrink: 0;
 }
+
 
 .dark-blue {
     background-color: #1F2937;
