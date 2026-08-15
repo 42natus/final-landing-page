@@ -45,6 +45,11 @@ img {
     padding: 18px 300px;
 }
 
+.grey {
+    background-color: #E5E7EB;
+    padding: 96px 510px;
+}
+
 .logo {
     font-size: 24px;
     color: #F9FAF8;
@@ -105,4 +110,18 @@ button {
 
 .box {
     width: 150px;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote div {
+    font-size: 24px;
+    font-weight: 700;
+    text-align: right;
+    font-style: normal;
 }
