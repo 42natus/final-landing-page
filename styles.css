@@ -78,12 +78,19 @@ p {
 
 .hero-text {
     width: 35%;
-    color: #F9FAF8;
 }
 
-.hero-text h1,
+.hero-text h1{
+    margin-bottom: 8px;
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
 .hero-text p {
-    margin-bottom:8px;
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #E5E7EB;
 }
 
 button {
