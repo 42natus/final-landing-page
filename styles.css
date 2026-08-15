@@ -50,6 +50,10 @@ img {
     padding: 96px 510px;
 }
 
+.white {
+    padding: 72px 300px;
+}
+
 .logo {
     font-size: 24px;
     color: #F9FAF8;
@@ -124,4 +128,23 @@ button {
     font-weight: 700;
     text-align: right;
     font-style: normal;
+}
+
+.cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3882F6;
+    padding: 36px 180px;
+    border-radius: 8px;
+}
+
+.cta button {
+    border: 2px solid #F9FAF8;
+}
+
+h3,
+.cta p {
+    margin: 0;
+    color: #F9FAF8;
 }
