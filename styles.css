@@ -31,15 +31,47 @@ a {
 header {
     display: flex;
     justify-content: space-between;
+    margin-bottom: 52px;
+}
+
+img {
+    width: 500px;
+    height: 250px;
+    flex-shrink: 0;
 }
 
 .dark-blue {
     background-color: #1F2937;
-    padding: 18px 400px;
+    padding: 18px 300px;
 }
 
 .logo {
     font-size: 24px;
     color: #F9FAF8;
     font-weight: 700;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.hero-text {
+    width: 500px;
+}
+
+.hero-text h1,
+.hero-text p {
+    color: #F9FAF8;
+    margin: 0 0 8px 0;
+}
+
+button {
+    background-color: #3882F6;
+    margin-top: 8px;
+    padding: 8px 32px;
+    color: #F9FAF8;
+    border: none;
+    border-radius: 8px;
 }
